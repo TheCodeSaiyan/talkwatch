@@ -43,7 +43,7 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/docs" -u "$(id -u):$(id -g)" -e TALKWATCH_DOCS_FOOTER="TalkWatch ${GITHUB_REF_NAME#v}. MIT licence. Not affiliated with Ubiquiti." squidfunk/mkdocs-material:9.7.7@sha256:51b87149d227691486b5f08993d28c65ca7e4990010664b697265b8e6fcd5287 \
             build --strict --site-dir /docs/site
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: site
 
