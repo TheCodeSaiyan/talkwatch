@@ -1,0 +1,32 @@
+# Who must be asked to review a change.
+#
+# The last matching line wins, so the catch-all comes first and the
+# sensitive paths follow it. Add a co-maintainer's area straight after the
+# catch-all, above the sensitive paths, so it can't override them.
+
+* @ntatschner
+
+# CI, releases and review rules
+/.github/ @ntatschner
+
+# Images, deployment and database setup
+/Dockerfile @ntatschner
+/.dockerignore @ntatschner
+/compose.yaml @ntatschner
+/db-init/ @ntatschner
+
+# Build, hook and check scripts
+/scripts/ @ntatschner
+/.githooks/ @ntatschner
+/tools/TalkWatch.FixtureGuard/ @ntatschner
+
+# Dependencies and toolchain
+/.config/ @ntatschner
+/global.json @ntatschner
+/Directory.Build.props @ntatschner
+/Directory.Packages.props @ntatschner
+
+# Policy
+/SECURITY.md @ntatschner
+/docs/data-protection.md @ntatschner
+/LICENSE @ntatschner
